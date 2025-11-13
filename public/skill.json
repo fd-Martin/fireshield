@@ -1,0 +1,74 @@
+[
+  {
+    "skillId": 1,
+    "skillName": "Beginner Guitar Lessons",
+    "providerName": "Alex Martin",
+    "providerEmail": "alex@skillswap.com",
+    "price": 20,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Acoustic guitar classes for complete beginners. Learn basic chords, strumming patterns, and simple songs in a fun and interactive environment.",
+    "image": "https://i.ibb.co.com/b5Vz3qnQ/guiter.jpg",
+    "category": "Music"
+  },
+  {
+    "skillId": 2,
+    "skillName": "Spoken English Practice",
+    "providerName": "Sara Hossain",
+    "providerEmail": "sara@skillswap.com",
+    "price": 10,
+    "rating": 4.6,
+    "slotsAvailable": 5,
+    "description": "Conversational English sessions for non-native speakers focusing on pronunciation, vocabulary, and confidence building through real-world dialogue practice.",
+    "image": "https://i.ibb.co.com/KxWYDnJn/english.jpg",
+    "category": "Language"
+  },
+  {
+    "skillId": 3,
+    "skillName": "Basic Web Development",
+    "providerName": "James Carter",
+    "providerEmail": "james@skillswap.com",
+    "price": 25,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Learn to build and design your first responsive website using HTML, CSS, and JavaScript with hands-on guidance and small projects.",
+    "image": "https://i.ibb.co.com/cKm3wQqw/web.jpg",
+    "category": "Technology"
+  },
+  {
+    "skillId": 4,
+    "skillName": "Watercolor Painting Basics",
+    "providerName": "Lina Chowdhury",
+    "providerEmail": "lina@skillswap.com",
+    "price": 15,
+    "rating": 4.7,
+    "slotsAvailable": 6,
+    "description": "A relaxing beginner’s course exploring watercolor techniques such as blending, layering, and color theory to create beautiful art pieces.",
+    "image": "https://i.ibb.co.com/WpDf78Fq/water.webp",
+    "category": "Art & Design"
+  },
+  {
+    "skillId": 5,
+    "skillName": "Digital Marketing Fundamentals",
+    "providerName": "Rahim Khan",
+    "providerEmail": "rahim@skillswap.com",
+    "price": 30,
+    "rating": 4.5,
+    "slotsAvailable": 2,
+    "description": "Master the basics of SEO, content marketing, and social media strategy to effectively promote businesses online.",
+    "image": "https://i.ibb.co.com/zTX43wMc/diggity-marketing-SB0-WARG16-HI-unsplash.jpg",
+    "category": "Business"
+  },
+  {
+    "skillId": 6,
+    "skillName": "Yoga for Stress Relief",
+    "providerName": "Meera Patel",
+    "providerEmail": "meera@skillswap.com",
+    "price": 12,
+    "rating": 4.9,
+    "slotsAvailable": 8,
+    "description": "Gentle yoga sessions designed to improve flexibility, breathing, and mental calmness for people of all fitness levels.",
+    "image": "https://i.ibb.co.com/6RkCgyxg/kike-vega-F2qh3yjz6-Jk-unsplash.jpg",
+    "category": "Health & Fitness"
+  }
+]

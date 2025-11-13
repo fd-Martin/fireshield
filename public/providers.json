@@ -1,0 +1,38 @@
+[
+  {
+    "providerName": "Alex Martin",
+    "providerEmail": "alex@skillswap.com",
+    "rating": 4.8,
+    "image": "https://i.ibb.co/m5SHYV0Y/nem-malosi-8o7-OR3-YJOvo-unsplash.jpg"
+  },
+  {
+    "providerName": "Sara Hossain",
+    "providerEmail": "sara@skillswap.com",
+    "rating": 4.6,
+    "image": "https://i.ibb.co/FqgLx2SX/jimmy-chang-Vplzfr-Qv-Cm4-unsplash.jpg"
+  },
+  {
+    "providerName": "James Carter",
+    "providerEmail": "james@skillswap.com",
+    "rating": 4.9,
+    "image": "https://i.ibb.co/F4pDFvsG/yilmaz-akin-orf1-Esn-Hh-ZE-unsplash.jpg"
+  },
+  {
+    "providerName": "Lina Chowdhury",
+    "providerEmail": "lina@skillswap.com",
+    "rating": 4.7,
+    "image": "https://i.ibb.co/F4CfNNq3/gabriel-tovar-LOjd2-Gt2-Mj-Q-unsplash.jpg"
+  },
+  {
+    "providerName": "Rahim Khan",
+    "providerEmail": "rahim@skillswap.com",
+    "rating": 4.5,
+    "image": "https://i.ibb.co/VWB5krkp/ingles-para-devs-KBDGfw-Zd9f-Q-unsplash.jpg"
+  },
+  {
+    "providerName": "Meera Patel",
+    "providerEmail": "meera@skillswap.com",
+    "rating": 4.9,
+    "image": "https://i.ibb.co/0jbZyPsZ/antonio-rivera-l-Hn-EBc7c7x-I-unsplash.jpg"
+  }
+]
